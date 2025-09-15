@@ -62,6 +62,7 @@
     "iostream": "cpp",
     "sstream": "cpp",
     "cstring": "cpp",
-    "string": "cpp"
+    "string": "cpp",
+    "ctime": "cpp"
   }
 }
